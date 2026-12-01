@@ -41,7 +41,7 @@
     <!-- Bahmni modules -->
     <appointmentsVersion>1.2.1</appointmentsVersion>
     <atomfeedVersion>2.5.6</atomfeedVersion>
-    <bahmnicoreVersion>0.93-SNAPSHOT</bahmnicoreVersion>
+    <bahmnicoreVersion>0.93.1</bahmnicoreVersion>
     <bahmniieomodVersion>1.1.0-629dc24</bahmniieomodVersion>
     <bedmanagementVersion>5.11.0</bedmanagementVersion>
     <episodesVersion>1.0-SNAPSHOT</episodesVersion>
